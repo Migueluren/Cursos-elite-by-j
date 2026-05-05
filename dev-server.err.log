@@ -1,0 +1,168 @@
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'nombre' does not exist on type 'User'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/components/navbar/navbar.ts:42:133:
+[37m      42 │ ...uppercase tracking-widest">{{ auth.currentUser()?.[32mnombre[37m }}</span>
+         ╵                                                      [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'nombre' does not exist on type 'User'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:23:77:
+[37m      23 │ ...Hola, {{ auth.currentUser()?.[32mnombre[37m }} • Bienvenido de nuevo</p>
+         ╵                                 [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'id' does not exist on type 'User'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:145:96:
+[37m      145 │ ...e-500 mt-1">Terminal {{ auth.currentUser()?.[32mid[37m }} • Hace 1h</p>
+          ╵                                                [32m~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'getToken' does not exist on type 'AuthService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/services/platform.ts:15:43:
+[37m      15 │       'Authorization': `Bearer ${this.auth.[32mgetToken[37m()}`
+         ╵                                            [32m~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2353: Object literal may only specify known properties, and 'name' does not exist in type 'User'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/services/auth.ts:49:8:
+[37m      49 │         [32mname[37m: 'Admin J',
+         ╵         [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2353: Object literal may only specify known properties, and 'name' does not exist in type 'User'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/services/auth.ts:66:8:
+[37m      66 │         [32mname[37m: nombre,
+         ╵         [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'getToken' does not exist on type 'AuthService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/services/platform.ts:15:43:
+[37m      15 │       'Authorization': `Bearer ${this.auth.[32mgetToken[37m()}`
+         ╵                                            [32m~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'getToken' does not exist on type 'AuthService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/services/platform.ts:15:43:
+[37m      15 │       'Authorization': `Bearer ${this.auth.[32mgetToken[37m()}`
+         ╵                                            [32m~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'globalProgress' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:39:64:
+[37m      39 │ ...ss="text-4xl font-black text-white">{{ [32mglobalProgress[37m() }}%</span>
+         ╵                                           [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'globalProgress' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:40:71:
+[37m      40 │ ... text-slate-500 mb-1">{{ [32mglobalProgress[37m() > 0 ? 'En progreso' :...
+         ╵                             [32m~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'globalProgress' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:39:64:
+[37m      39 │ ...ss="text-4xl font-black text-white">{{ [32mglobalProgress[37m() }}%</span>
+         ╵                                           [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'globalProgress' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:40:71:
+[37m      40 │ ... text-slate-500 mb-1">{{ [32mglobalProgress[37m() > 0 ? 'En progreso' :...
+         ╵                             [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'activeCoursesCount' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:46:64:
+[37m      46 │ ..."text-4xl font-black text-white">{{ [32mactiveCoursesCount[37m() }}</span>
+         ╵                                        [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Unexpected closing tag "div". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:157:14:
+[37m      157 │               [32m</div>[37m
+          ╵               [32m~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'globalProgress' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:39:64:
+[37m      39 │ ...ss="text-4xl font-black text-white">{{ [32mglobalProgress[37m() }}%</span>
+         ╵                                           [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'globalProgress' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:40:71:
+[37m      40 │ ... text-slate-500 mb-1">{{ [32mglobalProgress[37m() > 0 ? 'En progreso' :...
+         ╵                             [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'activeCoursesCount' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:46:64:
+[37m      46 │ ..."text-4xl font-black text-white">{{ [32mactiveCoursesCount[37m() }}</span>
+         ╵                                        [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'startedCourses' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:60:15:
+[37m      60 │           @if ([32mstartedCourses[37m().length === 0) {
+         ╵                [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'startedCourses' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:71:28:
+[37m      71 │             @for (course of [32mstartedCourses[37m(); track course.id) {
+         ╵                             [32m~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'startedCourses' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:60:15:
+[37m      60 │           @if ([32mstartedCourses[37m().length === 0) {
+         ╵                [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'startedCourses' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:71:28:
+[37m      71 │             @for (course of [32mstartedCourses[37m(); track course.id) {
+         ╵                             [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'certificateProgress' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:183:98:
+[37m      183 │ ...-all duration-700" [style.width.%]="[32mcertificateProgress[37m()"></div>
+          ╵                                        [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'certificateProgress' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:185:99:
+[37m      185 │ ...dest leading-relaxed">{{ [32mcertificateProgress[37m() }}% completado</p>
+          ╵                             [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'completeCourse' does not exist on type 'Dashboard'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.ts:106:33:
+[37m      106 │                         (click)="[32mcompleteCourse[37m(course.id)"
+          ╵                                  [32m~~~~~~~~~~~~~~[0m
+
+[39m[22m
